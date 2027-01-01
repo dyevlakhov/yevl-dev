@@ -22,15 +22,15 @@ export const areas: Area[] = [
   },
   {
     id: 'ai',
-    title: 'AI-функції',
-    summary: 'Продуктові функції на основі LLM та агенти, що автоматизують інженерну роботу.',
-    proof: 'Планувальник харчування; агенти Claude Code в Unity',
+    title: 'AI-інструменти',
+    summary: 'Власні skills та агенти для Claude Code, що автоматизують рутинні інженерні задачі.',
+    proof: 'Unity: skills та агенти для Claude Code',
   },
   {
     id: 'mobile',
     title: 'Мобільні застосунки з нуля',
     summary: 'Кросплатформні застосунки від ідеї до релізу в магазинах.',
-    proof: 'Career PRO (одноосібно); планувальник харчування (Expo)',
+    proof: 'Career PRO (одноосібно)',
   },
   {
     id: 'integrations',

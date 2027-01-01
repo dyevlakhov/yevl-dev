@@ -18,15 +18,6 @@ export const cases: CaseSummary[] = [
     diagram: 'architecture',
   },
   {
-    slug: 'meal-planner',
-    meta: ['closed alpha', 'personal project'],
-    title: 'Family meal planner',
-    summary:
-      'A mobile app and API I build and run alone, with AI-generated recipes that a person approves before they reach the plan. Run like a real product: architecture decisions recorded as ADRs and backups verified by test restores.',
-    tags: ['ai', 'mobile', 'backend', 'cloud'],
-    diagram: 'decisions',
-  },
-  {
     slug: 'career-pro',
     meta: ['2021', 'Career PRO'],
     title: 'Huntd: iOS and Android app, shipped solo',

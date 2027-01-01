@@ -1311,10 +1311,6 @@ body {
   --tile-glow: rgb(255 157 176 / 0.16);
 }
 
-:root:not([data-theme='dark'], [data-theme='light']) .case-tile[data-diagram='decisions'] {
-  --tile-glow: rgb(134 227 201 / 0.13);
-}
-
 :root:not([data-theme='dark'], [data-theme='light']) .case-tile[data-diagram='release'] {
   --tile-glow: rgb(255 197 138 / 0.15);
 }

@@ -3,10 +3,8 @@ import { createElement, type ReactNode } from 'react';
 import type { Locale } from '@/i18n/locales';
 import { caseMetaSchema, type CaseMeta, type CaseSlug } from '../schema';
 import enCareerPro, { meta as enCareerProMeta } from './en/career-pro.mdx';
-import enMealPlanner, { meta as enMealPlannerMeta } from './en/meal-planner.mdx';
 import enUnity, { meta as enUnityMeta } from './en/unity.mdx';
 import ukCareerPro, { meta as ukCareerProMeta } from './uk/career-pro.mdx';
-import ukMealPlanner, { meta as ukMealPlannerMeta } from './uk/meal-planner.mdx';
 import ukUnity, { meta as ukUnityMeta } from './uk/unity.mdx';
 
 type Entry = { Body: MDXContent; meta: unknown };
@@ -14,12 +12,10 @@ type Entry = { Body: MDXContent; meta: unknown };
 const entries: Record<Locale, Record<CaseSlug, Entry>> = {
   en: {
     unity: { Body: enUnity, meta: enUnityMeta },
-    'meal-planner': { Body: enMealPlanner, meta: enMealPlannerMeta },
     'career-pro': { Body: enCareerPro, meta: enCareerProMeta },
   },
   uk: {
     unity: { Body: ukUnity, meta: ukUnityMeta },
-    'meal-planner': { Body: ukMealPlanner, meta: ukMealPlannerMeta },
     'career-pro': { Body: ukCareerPro, meta: ukCareerProMeta },
   },
 };

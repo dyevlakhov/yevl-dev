@@ -58,7 +58,7 @@ export type Messages = {
     download: string;
   };
   cases: { read: string; collapse: string; result: string };
-  diagrams: Record<'architecture' | 'decisions' | 'release', { file: string; label: string }>;
+  diagrams: Record<'architecture' | 'release', { file: string; label: string }>;
   terminal: {
     label: string;
     inputLabel: string;
@@ -149,11 +149,6 @@ export const messages: Record<Locale, Messages> = {
         label:
           'Diagram: dashboards call the API; the API hands slow work to an SQS queue and a worker, and talks to another service over gRPC; Terraform and CI/CD underneath.',
       },
-      decisions: {
-        file: 'decisions.log',
-        label:
-          'Commit log: the web client was frozen in favour of Expo, AI recipe generation was added, decisions are kept as ADRs, and backup restore is tested.',
-      },
       release: {
         file: 'release.yml',
         label: 'Pipeline: test, then build, then release to the App Store and Google Play.',
@@ -184,8 +179,7 @@ export const messages: Record<Locale, Messages> = {
       copyFailed: 'Could not copy. The address is {email}',
       newTab: '(opens in a new tab)',
       opening: 'Opening {target}...',
-      gotoUsage:
-        'usage: goto expertise | work | experience | contact | unity | meal-planner | career-pro',
+      gotoUsage: 'usage: goto expertise | work | experience | contact | unity | career-pro',
       going: 'Jumping to #{id}.',
       theme: 'Switching theme.',
       themeSet: 'Theme: {name}.',
@@ -269,11 +263,6 @@ export const messages: Record<Locale, Messages> = {
         label:
           'Схема: дашборди звертаються до API; API передає повільну роботу в чергу SQS і обробник та спілкується з іншим сервісом через gRPC; під ними Terraform і CI/CD.',
       },
-      decisions: {
-        file: 'decisions.log',
-        label:
-          'Журнал комітів: вебклієнт заморожено на користь Expo, додано AI-генерацію рецептів, рішення зберігаються як ADR, відновлення з бекапу перевірено.',
-      },
       release: {
         file: 'release.yml',
         label: 'Пайплайн: тести, потім збірка, потім реліз в App Store і Google Play.',
@@ -304,8 +293,7 @@ export const messages: Record<Locale, Messages> = {
       copyFailed: 'Не вдалося скопіювати. Адреса: {email}',
       newTab: '(відкриється в новій вкладці)',
       opening: 'Відкриваю {target}...',
-      gotoUsage:
-        'використання: goto expertise | work | experience | contact | unity | meal-planner | career-pro',
+      gotoUsage: 'використання: goto expertise | work | experience | contact | unity | career-pro',
       going: 'Переходжу до #{id}.',
       theme: 'Перемикаю тему.',
       themeSet: 'Тема: {name}.',

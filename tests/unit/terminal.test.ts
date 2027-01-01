@@ -84,7 +84,7 @@ describe('terminal interpreter', () => {
     const bad = run('goto nope', ctx());
     expect(bad.lines[0]?.text).toBe(messages.en.terminal.gotoUsage);
     for (const locale of ['en', 'uk'] as const) {
-      for (const slug of ['unity', 'meal-planner', 'career-pro']) {
+      for (const slug of ['unity', 'career-pro']) {
         expect(messages[locale].terminal.gotoUsage).toContain(slug);
       }
     }

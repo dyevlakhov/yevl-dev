@@ -67,34 +67,6 @@ export function ArchitectureDiagram({ label }: { label: string }) {
   );
 }
 
-const commits: [string, string][] = [
-  ['var(--amber)', 'adr: freeze web client, go Expo'],
-  ['var(--amber)', 'feat: AI recipe generation'],
-  ['var(--amber)', 'docs: architecture decision records'],
-  ['var(--green)', 'test: backup restore'],
-];
-
-export function DecisionsDiagram({ label }: { label: string }) {
-  return (
-    <Svg label={label} viewBox="0 0 420 180">
-      <g fontSize="12">
-        <text x="24" y="34" fill="var(--tileMuted)">
-          $ git log --oneline
-        </text>
-        <path className="motion-flow" fill="none" d="M28 66 V146" stroke="var(--tileRule)" />
-        {commits.map(([color, text], i) => (
-          <g key={text}>
-            <circle cx="28" cy={62 + i * 27} r="4" fill={color} />
-            <text x="44" y={66 + i * 27} fill="var(--tileText)">
-              {text}
-            </text>
-          </g>
-        ))}
-      </g>
-    </Svg>
-  );
-}
-
 export function ReleaseDiagram({ label }: { label: string }) {
   return (
     <Svg label={label} viewBox="0 0 420 150">

@@ -49,7 +49,6 @@ const GOTO_TARGETS: readonly GotoTarget[] = [
   'experience',
   'contact',
   'unity',
-  'meal-planner',
   'career-pro',
 ];
 

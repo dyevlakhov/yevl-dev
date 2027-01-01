@@ -5,7 +5,7 @@ import { messages } from '../../src/i18n/messages';
 import { getContent } from '../../src/content';
 import { expectNoA11yViolations } from './helpers';
 
-const slugs = ['unity', 'meal-planner', 'career-pro'] as const;
+const slugs = ['unity', 'career-pro'] as const;
 const details = (page: Page, slug: string) => page.locator(`details[data-case="${slug}"]`);
 const hash = (page: Page) => page.evaluate(() => location.hash);
 
