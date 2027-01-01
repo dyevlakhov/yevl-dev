@@ -38,7 +38,7 @@ export const areaSchema = z.object({
 });
 
 export const caseSummarySchema = z.object({
-  slug: z.enum(['unity', 'meal-planner', 'career-pro']),
+  slug: z.enum(['unity', 'career-pro']),
   /** Two short lines shown in the meta column: when (or a status), and where or what. */
   meta: z.tuple([z.string().min(1), z.string().min(1)]),
   title: z.string().min(1),
@@ -48,7 +48,7 @@ export const caseSummarySchema = z.object({
   /** Short list of the owner's own contributions, shown on the card. */
   highlights: z.array(z.string().min(1)).min(1).optional(),
   tags: z.array(z.string().min(1)).min(1),
-  diagram: z.enum(['architecture', 'decisions', 'release']),
+  diagram: z.enum(['architecture', 'release']),
 });
 
 /** `export const meta` at the top of each case body (src/content/cases/<locale>/<slug>.mdx). */

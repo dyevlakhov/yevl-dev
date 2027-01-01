@@ -6,15 +6,10 @@ import { Section } from '@/components/ui/Section';
 import { SmartLink } from '@/components/ui/ExternalLink';
 import { CaseDetails } from './CaseDetails';
 import { heroActions } from './actions';
-import {
-  ArchitectureDiagram,
-  DecisionsDiagram,
-  ReleaseDiagram,
-} from '@/components/diagrams/Diagrams';
+import { ArchitectureDiagram, ReleaseDiagram } from '@/components/diagrams/Diagrams';
 
 const diagrams = {
   architecture: ArchitectureDiagram,
-  decisions: DecisionsDiagram,
   release: ReleaseDiagram,
 };
 

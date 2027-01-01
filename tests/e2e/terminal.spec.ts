@@ -182,13 +182,13 @@ test('goto moves focus to the section', async ({ page }) => {
   await expect(page.locator('#experience')).toBeFocused();
 });
 
-test('goto meal-planner opens the case and focuses its card', async ({ page }) => {
+test('goto career-pro opens the case and focuses its card', async ({ page }) => {
   await page.goto('/');
   await input(page).click();
-  await page.keyboard.type('goto meal-planner');
+  await page.keyboard.type('goto career-pro');
   await page.keyboard.press('Enter');
-  await expect(page.locator('details[data-case="meal-planner"]')).toHaveAttribute('open', '');
-  await expect(page.locator('article#meal-planner')).toBeFocused();
+  await expect(page.locator('details[data-case="career-pro"]')).toHaveAttribute('open', '');
+  await expect(page.locator('article#career-pro')).toBeFocused();
 });
 
 // Effect 15 (ADR 0002): a ghost hint types once when the terminal comes into view.

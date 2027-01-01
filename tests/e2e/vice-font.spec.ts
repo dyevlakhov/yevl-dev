@@ -85,14 +85,7 @@ for (const width of [320, 360, 375, 414, 768, 1024, 1280]) {
     await page.setViewportSize({ width, height: 900 });
     await routeScienceGothic(page, 'delay');
     await page.goto('/', { waitUntil: 'domcontentloaded' });
-    const selectors = [
-      '#unity h3',
-      '#meal-planner h3',
-      '#career-pro h3',
-      '#contact h2',
-      '#work h2',
-      '#expertise h3',
-    ];
+    const selectors = ['#unity h3', '#career-pro h3', '#contact h2', '#work h2', '#expertise h3'];
     await page.locator(selectors[0]!).waitFor();
     await fallbacksSettled(page);
     const heights = () =>

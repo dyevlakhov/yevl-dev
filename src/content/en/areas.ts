@@ -21,15 +21,15 @@ export const areas: Area[] = [
   },
   {
     id: 'ai',
-    title: 'AI features',
-    summary: 'LLM-powered product features and agents that automate engineering work.',
-    proof: 'Meal planner; Claude Code agents at Unity',
+    title: 'AI tooling',
+    summary: 'Custom Claude Code skills and agents that automate recurring engineering tasks.',
+    proof: 'Unity: Claude Code skills and agents',
   },
   {
     id: 'mobile',
     title: 'Mobile, 0 to 1',
     summary: 'Cross-platform apps taken from idea to store release.',
-    proof: 'Career PRO (solo); meal planner (Expo)',
+    proof: 'Career PRO (solo)',
   },
   {
     id: 'integrations',

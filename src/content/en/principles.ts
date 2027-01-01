@@ -13,7 +13,7 @@ export const principles: Principle[] = [
   },
   {
     title: 'Pick the simplest structure the team can run',
-    body: 'At Unity, with a team and a large product, the answer was services. In my meal planner, with one developer, it is a single process on one database. The right structure depends on who has to keep it running.',
-    caseSlug: 'meal-planner',
+    body: 'At Unity, with a team and a large product, the answer was services. For one developer and a small product, a single process on one database can be enough. The right structure depends on who has to keep it running.',
+    caseSlug: 'unity',
   },
 ];

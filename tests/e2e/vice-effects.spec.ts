@@ -41,7 +41,7 @@ test.describe('vice effects (default theme)', () => {
   });
 
   test('case tiles glow from the bottom', async ({ page }) => {
-    for (const d of ['architecture', 'decisions', 'release'])
+    for (const d of ['architecture', 'release'])
       expect(
         await style(page, `.case-tile[data-diagram="${d}"]`, null, 'background-image'),
         d,

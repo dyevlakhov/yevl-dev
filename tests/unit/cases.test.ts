@@ -8,7 +8,7 @@ import { guardPatterns, guardTerms } from '../guard-terms';
 
 // Case bodies are MDX (docs/architecture.md, Content). Vitest reads
 // them as raw text, so the copy rules and EN/UK parity are checked without an MDX transform.
-const slugs = ['unity', 'meal-planner', 'career-pro'] as const;
+const slugs = ['unity', 'career-pro'] as const;
 const file = (locale: string, slug: string) =>
   join(process.cwd(), 'src/content/cases', locale, `${slug}.mdx`);
 const read = (locale: string, slug: string) => readFileSync(file(locale, slug), 'utf8');
@@ -78,11 +78,6 @@ describe('case cards (job-search positioning)', () => {
     expect(unity.result).toBe(
       'After selected operations moved to an Amazon SQS worker, the affected API requests could return before background processing finished.',
     );
-  });
-
-  test('meal planner meta says closed alpha and personal project', () => {
-    expect(card('en', 'meal-planner').meta).toEqual(['closed alpha', 'personal project']);
-    expect(card('uk', 'meal-planner').meta).toEqual(['закрита альфа', 'особистий проєкт']);
   });
 
   test.each(locales)('%s: the Career PRO card is titled after the product, Huntd', (locale) => {
